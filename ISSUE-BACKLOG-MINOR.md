@@ -89,7 +89,7 @@ Improve API traceability by logging all incoming requests with request duration 
 
 ---
 
-## #6: Add Pytest / Jest unit test verifying 400 Bad Request on invalid barcode hash
+## #6: Add Pytest unit test verifying 400 Bad Request on invalid barcode hash
 
 - **Labels**: `complexity:trivial, backend, testing, good first issue`
 
@@ -100,9 +100,9 @@ Improve API traceability by logging all incoming requests with request duration 
 Verify that the barcode verification endpoint rejects malformed or non-hexadecimal hash strings.
 
 ### Requirements
-- Write test in `tests/verification.test.ts` testing malformed barcode hash parameter.
+- Write test in `tests/` testing malformed barcode hash parameter.
 - Assert API returns HTTP 400 with descriptive error message.
-- Ensure test passes with `npm test` or `pytest`.
+- Ensure test passes with `pytest`.
 
 ---
 
